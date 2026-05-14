@@ -1,0 +1,102 @@
+.meals {
+  background: var(--surface);
+}
+
+.meals .button--secondary {
+  margin-top: var(--space-lg);
+}
+
+.meals__list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.2rem);
+  min-height: 360px;
+}
+
+.meals__list.is-loading .meal-card {
+  animation: pulse 1.1s ease-in-out infinite alternate;
+}
+
+.meal-card {
+  position: relative;
+  display: flex;
+  min-height: 420px;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition);
+}
+
+.meal-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.meal-card__image {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  background: #f3f4f6;
+}
+
+.meal-card__body {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  padding: clamp(1.5rem, 2.5vw, 2.4rem);
+}
+
+.meal-card__label {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  z-index: 1;
+  margin: 0;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  background: var(--accent-primary);
+  color: var(--text-inverse);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+  line-height: 1;
+}
+
+.meal-card__title {
+  margin: 0;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 1.7rem;
+  font-weight: var(--fw-bold);
+  line-height: 1.22;
+}
+
+@keyframes pulse {
+  from {
+    opacity: 0.55;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 1000px) {
+  .meals__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .meals__list {
+    grid-template-columns: 1fr;
+  }
+
+  .meal-card__title {
+    font-size: 1.35rem;
+  }
+}

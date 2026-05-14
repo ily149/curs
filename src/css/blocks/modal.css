@@ -1,0 +1,197 @@
+.modal {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: var(--container-pad);
+}
+
+.modal.is-open {
+  display: flex;
+}
+
+.modal__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(17, 24, 39, 0.62);
+  backdrop-filter: blur(4px);
+}
+
+.modal__dialog {
+  position: relative;
+  width: min(100%, 620px);
+  max-height: min(760px, 92svh);
+  overflow: auto;
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+}
+
+.modal__close {
+  position: absolute;
+  z-index: 1;
+  top: var(--space-md);
+  right: var(--space-md);
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text-primary);
+  font-size: var(--fs-xl);
+  line-height: 1;
+}
+
+.booking-form {
+  padding: clamp(1.5rem, 5vw, 2.6rem);
+}
+
+.booking-form__step,
+.booking-form__success {
+  display: none;
+}
+
+.booking-form__step.is-active,
+.booking-form__success.is-active {
+  display: block;
+}
+
+.booking-form__counter {
+  display: inline-flex;
+  margin: 0 0 var(--space-md);
+  padding: var(--space-2xs) var(--space-sm);
+  background: #fee2e2;
+  border-radius: 999px;
+  color: var(--accent-primary);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+}
+
+.booking-form__title {
+  margin: 0 0 var(--space-lg);
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-bold);
+  line-height: 1.15;
+}
+
+.booking-form__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+
+.form-field {
+  display: grid;
+  gap: var(--space-xs);
+}
+
+.form-field span,
+.booking-form__slots legend {
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+}
+
+.form-field input {
+  width: 100%;
+  min-height: 50px;
+  padding: 0 var(--space-md);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-sm);
+  background: #f9fafb;
+  color: var(--text-primary);
+}
+
+.form-field input:focus-visible {
+  border-color: var(--accent-primary);
+  outline: 3px solid rgba(220, 38, 38, 0.16);
+}
+
+.form-field__error {
+  min-height: 1.2em;
+  color: var(--accent-primary);
+  font-size: var(--fs-sm);
+}
+
+.booking-form__slots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-sm);
+  padding: 0;
+  margin: var(--space-md) 0 0;
+  border: 0;
+}
+
+.booking-form__slots legend {
+  grid-column: 1 / -1;
+  margin-bottom: var(--space-xs);
+}
+
+.booking-form__slots label {
+  position: relative;
+}
+
+.booking-form__slots input {
+  position: absolute;
+  opacity: 0;
+}
+
+.booking-form__slots span {
+  display: grid;
+  min-height: 50px;
+  place-items: center;
+  padding: var(--space-xs);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-sm);
+  background: #f9fafb;
+  text-align: center;
+  transition:
+    background-color var(--transition),
+    border-color var(--transition),
+    color var(--transition);
+}
+
+.booking-form__slots input:checked + span {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: var(--text-inverse);
+  font-weight: var(--fw-bold);
+}
+
+.booking-form__summary {
+  margin-top: var(--space-lg);
+  padding: var(--space-md);
+  background: #f9fafb;
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+}
+
+.booking-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+  margin-top: var(--space-xl);
+}
+
+@media (max-width: 560px) {
+  .booking-form__grid,
+  .booking-form__slots {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-form__actions {
+    flex-direction: column-reverse;
+  }
+
+  .booking-form__actions .button {
+    width: 100%;
+  }
+}

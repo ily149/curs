@@ -1,0 +1,14 @@
+@import './global/variables.css';
+@import './global/base.css';
+@import './blocks/button.css';
+@import './blocks/header.css';
+@import './blocks/hero.css';
+@import './blocks/section.css';
+@import './blocks/about.css';
+@import './blocks/menu.css';
+@import './blocks/halls.css';
+@import './blocks/meals.css';
+@import './blocks/reviews.css';
+@import './blocks/faq.css';
+@import './blocks/footer.css';
+@import './blocks/modal.css';

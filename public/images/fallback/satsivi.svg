@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Сациви">
+  <rect width="800" height="520" fill="#faf6f0"/>
+  <rect x="48" y="48" width="704" height="424" rx="32" fill="#f0e8db"/>
+  <circle cx="400" cy="256" r="142" fill="#c8985a"/>
+  <circle cx="400" cy="256" r="96" fill="#fffaf3"/>
+  <path d="M320 260c64-48 112-48 160 0-56 62-108 62-160 0z" fill="#7a1f2b"/>
+  <text x="400" y="438" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" fill="#2a2421">Сациви</text>
+</svg>

@@ -1,0 +1,45 @@
+.reviews {
+  background: var(--bg-secondary);
+}
+
+.reviews__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-xl);
+}
+
+.review-card {
+  display: flex;
+  min-height: 260px;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(1.5rem, 3vw, 2.4rem);
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.review-card__rating {
+  color: var(--accent-primary);
+  letter-spacing: 0;
+  font-size: var(--fs-lg);
+}
+
+.review-card__text {
+  margin: var(--space-lg) 0;
+  color: var(--text-muted);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-medium);
+}
+
+.review-card__footer {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--surface-border);
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+}

@@ -1,0 +1,17 @@
+{
+  "name": "tamada-booking",
+  "version": "1.0.0",
+  "private": true,
+  "homepage": "https://ily149.github.io/curs/",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "deploy": "gh-pages -d dist"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "vite": "^6.3.5"
+  }
+}

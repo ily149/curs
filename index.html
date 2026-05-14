@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Клиентская часть сайта ресторана грузинской кухни Сулико с меню, залами, FAQ и формой бронирования."
+    />
+    <title>Сулико — бронирование столиков</title>
+  </head>
+  <body>
+    <header class="header" id="siteHeader">
+      <div class="header__inner">
+        <a class="header__logo" href="#hero" aria-label="Сулико, на главный экран">
+          <span class="header__logo-mark">Г</span>
+          <span class="header__logo-text">Сулико</span>
+        </a>
+
+        <nav class="header__nav" id="mainNav" aria-label="Основная навигация">
+          <ul class="header__list">
+            <li><a class="header__link" href="#about">О ресторане</a></li>
+            <li><a class="header__link" href="#menu">Меню</a></li>
+            <li><a class="header__link" href="#halls">Залы</a></li>
+            <li><a class="header__link" href="#reviews">Отзывы</a></li>
+            <li><a class="header__link" href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <a class="header__phone" href="tel:+74951234567" aria-label="Позвонить в ресторан">
+            <svg class="header__phone-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.32 1.78.59 2.63a2 2 0 0 1-.45 2.11L8 9.71a16 16 0 0 0 6.29 6.29l1.25-1.25a2 2 0 0 1 2.11-.45c.85.27 1.73.47 2.63.59A2 2 0 0 1 22 16.92Z" />
+            </svg>
+            +7 (495) 123-45-67
+          </a>
+          <button
+            class="header__cta button button--small"
+            type="button"
+            id="bookingTriggerHeader"
+            data-booking-trigger
+            aria-label="Открыть форму бронирования столика"
+          >
+            Забронировать
+          </button>
+          <button
+            class="header__burger"
+            id="burgerBtn"
+            type="button"
+            aria-label="Открыть мобильное меню"
+            aria-expanded="false"
+            aria-controls="mainNav"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero" aria-labelledby="heroTitle">
+        <div class="hero__backdrop" aria-hidden="true"></div>
+        <div class="hero__inner container">
+          <p class="hero__eyebrow fade-in">Грузинская кухня в сердце Москвы</p>
+          <h1 class="hero__title fade-in" id="heroTitle">Добро пожаловать в Сулико</h1>
+          <p class="hero__lead fade-in">
+            Откройте для себя аутентичную грузинскую кухню в сердце Москвы.
+            Традиции гостеприимства, передаваемые из поколения в поколение.
+          </p>
+          <div class="hero__actions fade-in">
+            <button class="button" type="button" data-booking-trigger>
+              Забронировать столик
+            </button>
+            <a class="button button--ghost" href="#menu">Посмотреть меню</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="aboutTitle">
+        <div class="container about__grid">
+          <div class="about__visual fade-in" role="img" aria-label="Интерьер и атмосфера ресторана">
+            <div class="about__tile about__tile--large">IMG 1</div>
+            <div class="about__tile">IMG 2</div>
+          </div>
+          <div class="about__content fade-in">
+            <p class="section__eyebrow">О ресторане</p>
+            <h2 class="section__title" id="aboutTitle">О ресторане</h2>
+            <p>
+              Ресторан «Сулико» был основан в 2015 году семьей Джавахишвили,
+              которая привезла в Москву не просто рецепты, а целую философию
+              грузинского гостеприимства — «стумари упали сахлиса» (гость — дар небес).
+            </p>
+            <p>
+              Наш шеф-повар Гиорги Мачавариани — потомственный кулинар из Тбилиси,
+              обучавшийся мастерству у легендарных поваров Грузии. Он лично отбирает
+              поставщиков специй, сыров и вина, чтобы каждое блюдо передавало
+              подлинный вкус Кавказа.
+            </p>
+            <p>
+              Мы верим, что еда — это не просто насыщение, а ритуал, объединяющий
+              людей. Именно поэтому в «Сулико» каждое блюдо подается так, словно
+              вы — почетный гость в грузинском доме: с душой, теплотой и искренней радостью.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section menu" id="menu" aria-labelledby="menuTitle">
+        <div class="container">
+          <div class="section__header fade-in">
+            <p class="section__eyebrow">Меню</p>
+            <h2 class="section__title" id="menuTitle">Наше меню</h2>
+            <p class="section__lead">
+              Каждое блюдо готовится по аутентичным рецептам с использованием свежих
+              ингредиентов высочайшего качества
+            </p>
+          </div>
+
+          <div class="menu__grid">
+            <article class="menu-card menu-card--featured fade-in">
+              <div class="menu-card__image menu-card__image--khachapuri" role="img" aria-label="Хачапури"></div>
+              <div class="menu-card__body">
+                <p class="menu-card__range">₽₽</p>
+                <h3 class="menu-card__title">Хачапури</h3>
+                <p class="menu-card__text">Традиционные грузинские лепешки с сыром</p>
+              </div>
+            </article>
+
+            <article class="menu-card fade-in">
+              <div class="menu-card__image menu-card__image--khinkali" role="img" aria-label="Хинкали"></div>
+              <div class="menu-card__body">
+                <p class="menu-card__range">₽₽</p>
+                <h3 class="menu-card__title">Хинкали</h3>
+                <p class="menu-card__text">Сочные грузинские пельмени с различными начинками</p>
+              </div>
+            </article>
+
+            <article class="menu-card fade-in">
+              <div class="menu-card__image menu-card__image--cold" role="img" aria-label="Холодные закуски"></div>
+              <div class="menu-card__body">
+                <p class="menu-card__range">₽</p>
+                <h3 class="menu-card__title">Холодные закуски</h3>
+                <p class="menu-card__text">Пхали, сациви, баклажаны с орехами</p>
+              </div>
+            </article>
+
+            <article class="menu-card fade-in">
+              <div class="menu-card__image menu-card__image--hot" role="img" aria-label="Горячие блюда"></div>
+              <div class="menu-card__body">
+                <p class="menu-card__range">₽₽₽</p>
+                <h3 class="menu-card__title">Горячие блюда</h3>
+                <p class="menu-card__text">Чахохбили, чашушули и мясные блюда из печи</p>
+              </div>
+            </article>
+
+            <article class="menu-card fade-in">
+              <div class="menu-card__image menu-card__image--dessert" role="img" aria-label="Десерты"></div>
+              <div class="menu-card__body">
+                <p class="menu-card__range">₽₽</p>
+                <h3 class="menu-card__title">Десерты</h3>
+                <p class="menu-card__text">Сладкие блюда, орехи, мед и домашние кремы</p>
+              </div>
+            </article>
+
+            <article class="menu-card fade-in">
+              <div class="menu-card__image menu-card__image--drink" role="img" aria-label="Напитки"></div>
+              <div class="menu-card__body">
+                <p class="menu-card__range">₽₽₽</p>
+                <h3 class="menu-card__title">Напитки</h3>
+                <p class="menu-card__text">Грузинские вина, лимонады и авторские напитки</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section halls" id="halls" aria-labelledby="hallsTitle">
+        <div class="container">
+          <div class="section__header fade-in">
+            <p class="section__eyebrow">Залы</p>
+            <h2 class="section__title" id="hallsTitle">Наши залы</h2>
+            <p class="section__lead">
+              Три уникальных пространства для любого повода
+            </p>
+          </div>
+
+          <div class="halls-slider fade-in" id="hallsSlider">
+            <button class="halls-slider__arrow halls-slider__arrow--prev" id="hallsPrev" type="button" aria-label="Предыдущий зал">
+              <span aria-hidden="true">‹</span>
+            </button>
+            <div class="halls-slider__track" id="hallsTrack" tabindex="0">
+              <article class="hall-card">
+                <div class="hall-card__image hall-card__image--main" role="img" aria-label="Основной зал"></div>
+                <div class="hall-card__content">
+                  <p class="hall-card__meta">Основной зал</p>
+                  <h3 class="hall-card__title">Основной зал</h3>
+                  <p class="hall-card__capacity">До 50 гостей</p>
+                  <p class="hall-card__text">Уютная атмосфера с традиционным грузинским декором, камином и живой музыкой по выходным</p>
+                </div>
+              </article>
+
+              <article class="hall-card">
+                <div class="hall-card__image hall-card__image--banquet" role="img" aria-label="Банкетный зал"></div>
+                <div class="hall-card__content">
+                  <p class="hall-card__meta">Банкетный зал</p>
+                  <h3 class="hall-card__title">Банкетный зал</h3>
+                  <p class="hall-card__capacity">До 80 гостей</p>
+                  <p class="hall-card__text">Пространство для праздников, семейных торжеств и больших компаний</p>
+                </div>
+              </article>
+
+              <article class="hall-card">
+                <div class="hall-card__image hall-card__image--veranda" role="img" aria-label="Веранда"></div>
+                <div class="hall-card__content">
+                  <p class="hall-card__meta">Веранда</p>
+                  <h3 class="hall-card__title">Веранда</h3>
+                  <p class="hall-card__capacity">До 30 гостей</p>
+                  <p class="hall-card__text">Светлый зал для спокойных встреч, ужинов и летних вечеров</p>
+                </div>
+              </article>
+            </div>
+            <button class="halls-slider__arrow halls-slider__arrow--next" id="hallsNext" type="button" aria-label="Следующий зал">
+              <span aria-hidden="true">›</span>
+            </button>
+            <div class="halls-slider__dots" aria-label="Навигация по залам"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section meals" id="mealsApiBlock" aria-labelledby="mealsTitle">
+        <div class="container">
+          <div class="section__header section__header--row fade-in">
+            <div>
+              <p class="section__eyebrow">API</p>
+              <h2 class="section__title" id="mealsTitle">Вдохновение шефа</h2>
+              <p class="section__lead">
+                Грузинская кухня открыта миру. Наш шеф изучает кулинарные традиции
+                разных стран, чтобы привнести новые идеи в классические рецепты
+              </p>
+            </div>
+            <button class="button button--secondary" type="button" data-meals-refresh>Обновить</button>
+          </div>
+
+          <div class="meals__list" data-meals-list aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section reviews" id="reviews" aria-labelledby="reviewsTitle">
+        <div class="container">
+          <div class="section__header fade-in">
+            <p class="section__eyebrow">Отзывы</p>
+            <h2 class="section__title" id="reviewsTitle">Отзывы гостей</h2>
+            <p class="section__lead">
+              Карточки отзывов содержат оценку, текст, имя и дату, как предусмотрено макетом.
+            </p>
+          </div>
+
+          <div class="reviews__grid">
+            <article class="review-card fade-in">
+              <div class="review-card__rating" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-card__text">Текст отзыва о теплой атмосфере, кухне и удобном бронировании.</p>
+              <footer class="review-card__footer">
+                <span>Гость ресторана</span>
+                <time datetime="2026-04">Дата</time>
+              </footer>
+            </article>
+            <article class="review-card fade-in">
+              <div class="review-card__rating" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-card__text">Текст отзыва о зале, подаче блюд и формате семейной встречи.</p>
+              <footer class="review-card__footer">
+                <span>Гость ресторана</span>
+                <time datetime="2026-04">Дата</time>
+              </footer>
+            </article>
+            <article class="review-card fade-in">
+              <div class="review-card__rating" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-card__text">Текст отзыва о меню, гостеприимстве и понятном интерфейсе сайта.</p>
+              <footer class="review-card__footer">
+                <span>Гость ресторана</span>
+                <time datetime="2026-04">Дата</time>
+              </footer>
+            </article>
+            <article class="review-card fade-in">
+              <div class="review-card__rating" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-card__text">Текст отзыва</p>
+              <footer class="review-card__footer">
+                <span>Имя</span>
+                <time datetime="2026-04">Дата</time>
+              </footer>
+            </article>
+            <article class="review-card fade-in">
+              <div class="review-card__rating" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-card__text">Текст отзыва</p>
+              <footer class="review-card__footer">
+                <span>Имя</span>
+                <time datetime="2026-04">Дата</time>
+              </footer>
+            </article>
+            <article class="review-card fade-in">
+              <div class="review-card__rating" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-card__text">Текст отзыва</p>
+              <footer class="review-card__footer">
+                <span>Имя</span>
+                <time datetime="2026-04">Дата</time>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq" aria-labelledby="faqTitle">
+        <div class="container faq__grid">
+          <div class="faq__intro fade-in">
+            <p class="section__eyebrow">FAQ</p>
+            <h2 class="section__title" id="faqTitle">Частые вопросы</h2>
+            <p class="section__lead">
+              Блок помогает быстро уточнить детали перед бронированием без лишней нагрузки на страницу.
+            </p>
+          </div>
+
+          <div class="faq__list accordion fade-in">
+            <article class="faq__item accordion__item">
+              <button class="accordion__trigger" type="button" aria-expanded="false">
+                Режим работы?
+                <span aria-hidden="true">+</span>
+              </button>
+              <div class="accordion__content">
+                <p>Режим работы можно уточнить перед оформлением брони.</p>
+              </div>
+            </article>
+
+            <article class="faq__item accordion__item">
+              <button class="accordion__trigger" type="button" aria-expanded="false">
+                Есть парковка?
+                <span aria-hidden="true">+</span>
+              </button>
+              <div class="accordion__content">
+                <p>Информация о парковке вынесена в FAQ как один из основных пользовательских сценариев.</p>
+              </div>
+            </article>
+
+            <article class="faq__item accordion__item">
+              <button class="accordion__trigger" type="button" aria-expanded="false">
+                Детское меню?
+                <span aria-hidden="true">+</span>
+              </button>
+              <div class="accordion__content">
+                <p>Детали детского меню доступны в блоке уточнения информации перед визитом.</p>
+              </div>
+            </article>
+
+            <article class="faq__item accordion__item">
+              <button class="accordion__trigger" type="button" aria-expanded="false">
+                Отмена брони?
+                <span aria-hidden="true">+</span>
+              </button>
+              <div class="accordion__content">
+                <p>Сценарий отмены брони предусмотрен как часть справочной информации для гостей.</p>
+              </div>
+            </article>
+
+            <article class="faq__item accordion__item">
+              <button class="accordion__trigger" type="button" aria-expanded="false">
+                Банкеты?
+                <span aria-hidden="true">+</span>
+              </button>
+              <div class="accordion__content">
+                <p>Банкетный формат поддерживается отдельным залом и может быть выбран при бронировании.</p>
+              </div>
+            </article>
+
+            <article class="faq__item accordion__item">
+              <button class="accordion__trigger" type="button" aria-expanded="false">
+                Оплата картой?
+                <span aria-hidden="true">+</span>
+              </button>
+              <div class="accordion__content">
+                <p>Ответ на вопрос 6</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a class="footer__logo" href="#hero">
+            <span class="header__logo-mark">Г</span>
+            <span class="header__logo-text">Сулико</span>
+          </a>
+          <p>Клиентская часть сайта для бронирования столиков в ресторане грузинской кухни.</p>
+        </div>
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <a href="#about">О ресторане</a>
+          <a href="#menu">Меню</a>
+          <a href="#halls">Залы</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="footer__contacts">
+          <p>Контакты</p>
+          <span>+7 (495) 123-45-67</span>
+          <span>Адрес ресторана</span>
+        </div>
+        <div class="footer__socials" aria-label="Социальные сети">
+          <a href="#" aria-label="Социальная сеть 1">S1</a>
+          <a href="#" aria-label="Социальная сеть 2">S2</a>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <span>© 2026 Сулико</span>
+        <a href="#">Политика</a>
+        <a href="#">Соглашение</a>
+      </div>
+    </footer>
+
+    <div class="modal" id="bookingModal" aria-hidden="true">
+      <div class="modal__overlay" data-modal-close></div>
+      <div
+        class="modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="bookingTitle"
+      >
+        <button class="modal__close" type="button" data-modal-close aria-label="Закрыть форму">×</button>
+        <form class="booking-form" id="bookingForm" novalidate>
+          <div class="booking-form__step" data-step>
+            <p class="booking-form__counter">Шаг 1 / 3</p>
+            <h2 class="booking-form__title" id="bookingTitle">Выбор даты</h2>
+            <div class="booking-form__grid">
+              <label class="form-field">
+                <span>Дата</span>
+                <input type="date" name="date" required />
+                <small class="form-field__error"></small>
+              </label>
+              <label class="form-field">
+                <span>Время</span>
+                <input type="time" name="time" required />
+                <small class="form-field__error"></small>
+              </label>
+            </div>
+            <div class="booking-form__actions">
+              <button class="button button--ghost" type="button" data-modal-close>Отмена</button>
+              <button class="button" type="button" data-next>Далее</button>
+            </div>
+          </div>
+
+          <div class="booking-form__step" data-step>
+            <p class="booking-form__counter">Шаг 2 / 3</p>
+            <h2 class="booking-form__title">Выбор времени и гостей</h2>
+            <label class="form-field">
+              <span>Количество гостей</span>
+              <input type="number" name="guests" min="1" max="20" value="2" required />
+              <small class="form-field__error"></small>
+            </label>
+            <fieldset class="booking-form__slots">
+              <legend>Зал</legend>
+              <label><input type="radio" name="hall" value="Основной зал" required /> <span>Основной зал</span></label>
+              <label><input type="radio" name="hall" value="Банкетный зал" /> <span>Банкетный зал</span></label>
+              <label><input type="radio" name="hall" value="Веранда" /> <span>Веранда</span></label>
+            </fieldset>
+            <small class="form-field__error" data-radio-error="hall"></small>
+            <div class="booking-form__actions">
+              <button class="button button--ghost" type="button" data-prev>Назад</button>
+              <button class="button" type="button" data-next>Далее</button>
+            </div>
+          </div>
+
+          <div class="booking-form__step" data-step>
+            <p class="booking-form__counter">Шаг 3 / 3</p>
+            <h2 class="booking-form__title">Контактные данные</h2>
+            <div class="booking-form__grid">
+              <label class="form-field">
+                <span>Имя</span>
+                <input type="text" name="name" autocomplete="name" required />
+                <small class="form-field__error"></small>
+              </label>
+              <label class="form-field">
+                <span>Телефон</span>
+                <input type="tel" name="phone" autocomplete="tel" required />
+                <small class="form-field__error"></small>
+              </label>
+              <label class="form-field">
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" />
+                <small class="form-field__error"></small>
+              </label>
+            </div>
+            <div class="booking-form__summary" id="bookingSummary">Сводка бронирования</div>
+            <div class="booking-form__actions">
+              <button class="button button--ghost" type="button" data-prev>Назад</button>
+              <button class="button" type="submit">Подтвердить</button>
+            </div>
+          </div>
+
+          <div class="booking-form__success" id="bookingSuccess" tabindex="-1">
+            <p class="booking-form__counter">Готово</p>
+            <h2 class="booking-form__title">Бронь подтверждена</h2>
+            <p>Форма завершила сценарий выбора даты, времени, гостей и контактных данных.</p>
+            <button class="button" type="button" data-modal-close>Закрыть</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>

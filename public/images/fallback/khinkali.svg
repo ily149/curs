@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Хинкали с бараниной">
+  <rect width="800" height="520" fill="#faf6f0"/>
+  <rect x="48" y="48" width="704" height="424" rx="32" fill="#f0e8db"/>
+  <g fill="#fffaf3" stroke="#c8985a" stroke-width="10">
+    <path d="M246 182c-50 54-70 148-22 200 36 38 106 38 142 0 48-52 28-146-22-200-28-30-70-30-98 0z"/>
+    <path d="M430 162c-54 58-76 162-24 218 40 42 116 42 156 0 52-56 30-160-24-218-30-32-78-32-108 0z"/>
+  </g>
+  <text x="400" y="438" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" fill="#2a2421">Хинкали</text>
+</svg>
